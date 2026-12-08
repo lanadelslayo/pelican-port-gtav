@@ -8,7 +8,7 @@ A custom asset-conversion pipeline and ScriptHookV companion mod that brings the
 
 ## AI Usage Disclosure
 
-**AI was used heavily throughout this entire project.** Almost all of the code in this repository — including the Python/Blender/Sollumz asset pipeline, C++ ScriptHookV companion mod, XAudio2 audio engine, diagnostic harness, and DLC metadata — was authored and iteratively debugged with AI coding agents (using the `universal-modder` modding workflow), with **Connor** directing the design, providing Halo/in-game visual references, testing every build in GTA V Enhanced, and guiding fixes and feature iterations.
+**AI was used heavily throughout this entire project.** Almost all of the code in this repository — including the Python/Blender/Sollumz asset pipeline, C++ ScriptHookV companion mod, XAudio2 audio engine, diagnostic harness, and DLC metadata — was authored and iteratively debugged with AI coding agents (using the `universal-modder` modding workflow), with **lanadelslayo** directing the design, providing Halo/in-game visual references, testing every build in GTA V Enhanced, and guiding fixes and feature iterations.
 
 The full chronological engineering log of experiments, bugs, root-cause investigations, and fixes is documented in [`MODLOG.md`](MODLOG.md).
 

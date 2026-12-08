@@ -314,7 +314,7 @@
 - User: entry radius too wide (was 16 m from the Pelican's origin). F/Y now enters only within [Entry] Range 3.5 m (flat, vehicle-local XY) of the seat_dside_f bone and |dz| <= Height 6 m (build/patch_entry.py). Elsewhere F stays GTA's (other cars work), but if GTA starts walking you to a Pelican (GET_VEHICLE_PED_IS_TRYING_TO_ENTER) CLEAR_PED_TASKS cancels it, so no circling. Installed, untested.
 
 ## 2026-10-10 rocket pods (user: rocket Warthog turret, pods + centre connector only, on the wing weapon pylons)
-- Restore point first: C:\Users\conno\halo-pelican-gta_restore\2026-10-10_pre-rocket-pods (project minus .venv,
+- Restore point first: ~\halo-pelican-gta_restore\2026-10-10_pre-rocket-pods (project minus .venv,
   9077/9077 files; installed dlc.rpf hash-checked, ASI, ini, sounds, manifest) + restore.ps1 (close GTA first).
 - Source: forge_halo.map (also m10/m70/boneyard..., not m45) objects\vehicles\human\warthog\weapons\warthog_rocket\
   warthog_rocket -> build/halo_rocket (export_mode.py), convert_textures -> build/blend/rocket_raw.blend
@@ -418,7 +418,7 @@
 - Installed (asi hash matches). Untested in game.
 
 ## 2026-10-10 Halo 3 cockpit trial (not installed)
-- Restore point first: C:\Users\conno\halo-pelican-gta_restore\2026-10-10_pre-h3-cockpit (project 9275 files + game
+- Restore point first: ~\halo-pelican-gta_restore\2026-10-10_pre-h3-cockpit (project 9275 files + game
   pack/asi/ini/sounds, rpf hash verified; restore.ps1).
 - Halo 3 MCC Pelican: objects\vehicles\pelican\pelican from halo3\maps\030_outskirts.map -> build/halo3_pelican
   (16 textures to PNG) -> build/blend/h3_pelican_raw.blend. Its seat / cockpit markers equal Reach's exactly
@@ -457,7 +457,7 @@
 - Probe after: 0 holes from the ramp, mid-bay sides and up high (0.02 m grid), 2 points mid-bay centre; only hairline
   corner specks (bay side wall meets bulkhead, floor level) from within ~0.7 m. Pilot views unchanged.
   Evidence: evidence/27_bay_* (before, h3 vs sabre), 28_bulkhead_before_after.png, 28_bulkhead_fixed_*.png.
-- Restore point: C:\Users\conno\halo-pelican-gta_restore\2026-10-10_pre-bulkhead-fix (yft/ytd, dlc.rpf, h3 blend).
+- Restore point: ~\halo-pelican-gta_restore\2026-10-10_pre-bulkhead-fix (yft/ytd, dlc.rpf, h3 blend).
 - Built, exported, pack verify 13/13, installed (hash matches). Pod prop unchanged (pod_data.h identical). Untested in game.
 
 ### 2026-10-10 [Debug] toggles in HaloPelican.ini
