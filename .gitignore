@@ -1,0 +1,37 @@
+# Python virtual environment & bytecode
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local third-party tools (Blender, CodeWalker, Reclaimer, RMF)
+tools/
+
+# Extracted game assets, intermediate build outputs, logs, and release archives
+build/
+evidence/
+
+# Compiled C++ mod / diag outputs and ScriptHookV SDK
+mod/build/
+diag/build/
+diag/third_party/shv/
+
+# Local agent / editor config & secrets
+AGENTS.md
+*.code-workspace
+.env
+.env.*
+
+# Safety net: never commit extracted game assets, binaries, or archives
+*.asi
+*.obj
+*.rpf
+*.yft
+*.ytd
+*.ydr
+*.dds
+*.oiv
+*.blend
+*.blend1
+*.rmf
+*.wav
+*.zip
