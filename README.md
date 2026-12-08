@@ -75,3 +75,9 @@ All keyboard bindings can be customized in `HaloPelican.ini` under `[Keys]`:
 
 - **Running the built mod:** GTA V Enhanced (Story Mode, BattlEye disabled via `-nobattleye`), ScriptHookV for GTA V Enhanced, ASI loader (`dinput8.dll`), `OpenRPF.asi`, and a trainer (e.g., Menyoo) to spawn `halopelican`.
 - **Rebuilding from source:** Local installs of *Halo: The Master Chief Collection* (Reach + Halo 3) and *GTA V Enhanced*, Python + `pythonnet`, Reclaimer, `vgmstream`, CodeWalker, Blender 5.2 + Sollumz/PyMateria, and MSVC Build Tools + ScriptHookV SDK for compiling the `.asi` plugins.
+
+---
+
+## License
+
+The original code, scripts, and configuration files in this repository are licensed under the [MIT License](LICENSE) — you are free to use, modify, and redistribute them as long as you keep the copyright and permission notice intact. This license applies only to the files in this repository and does not grant any rights to third-party *Halo* or *Grand Theft Auto V* assets.
